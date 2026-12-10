@@ -16,6 +16,6 @@ navLinks.querySelectorAll('a').forEach((link) => {
 });
 
 // IMPORTANT: Replace this with a professional email address you are comfortable sharing.
-const contactEmail = 'hanamariam469@gmail.com';
+const contactEmail = 'hananamariam469@gmail.com';
 const emailLink = document.querySelector('#email-link');
 emailLink.href = `mailto:${contactEmail}?subject=${encodeURIComponent('Website project enquiry')}`;
